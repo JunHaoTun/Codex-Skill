@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel agency"
+  short_description: "核验旅行社主体和团期报价，按人数和目的地生成单页咨询对照表"
+  default_prompt: "请用 $travel-agency，按我的出行人数、时间、目的地和所附旅行社资料核验信息，生成一页可直接询价的 Excel 对照清单。"
